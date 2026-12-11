@@ -84,7 +84,7 @@ function Home() {
         <div className="flex flex-wrap justify-center mt-8 gap-3 md:gap-5 lg:mt-12 lg:gap-15">
           <a
             href="#projects"
-            className="min-h-11 touch-manipulation text-base md:text-lg lg:text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-4 md:px-6 lg:px-8 rounded tracking-[0.12em] lg:tracking-[4px]"
+            className="home-hero-action text-base md:text-lg lg:text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-4 md:px-6 lg:px-8 rounded tracking-[0.12em] lg:tracking-[4px]"
             style={{ fontFamily: YapariTrial.style.fontFamily }}
           >
             MY DESIGN
@@ -92,7 +92,7 @@ function Home() {
 
           <a
             href="#about"
-            className="min-h-11 touch-manipulation text-base md:text-lg lg:text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-4 md:px-6 lg:px-8 rounded lg:ml-20 tracking-[0.12em] lg:tracking-[4px]"
+            className="home-hero-action text-base md:text-lg lg:text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-4 md:px-6 lg:px-8 rounded lg:ml-20 tracking-[0.12em] lg:tracking-[4px]"
             style={{ fontFamily: YapariTrial.style.fontFamily }}
           >
             ABOUT ME

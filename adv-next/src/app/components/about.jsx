@@ -21,11 +21,11 @@ const GlacialRegular = localFont({
 function About() {
   return (
     <div id="about" className="about scroll-mt-24">
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center px-5 py-12 md:py-16 mb-24 lg:mb-60">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center px-5 py-12 md:py-16 mb-24 md:mb-60">
         <div className="flex-1 space-y-8 md:space-y-10 text-left ml-0 md:ml-15">
           <div className="her scroll-reveal">
             <p
-              className="text-[clamp(2.75rem,7vw,5.625rem)]"
+              className="text-[clamp(2.75rem,6vw,5.625rem)] xl:text-[90px]"
               style={{ fontFamily: YapariTrial.style.fontFamily }}
             >
               WHO IS SHE?
@@ -41,7 +41,7 @@ function About() {
 
           <div className="history scroll-reveal">
             <h1
-              className="text-[clamp(2.25rem,5vw,4.0625rem)]"
+              className="text-[clamp(2.25rem,5vw,4.0625rem)] xl:text-[65px]"
               style={{ fontFamily: YapariTrial.style.fontFamily }}
             >
               From Paper to Pixel
@@ -79,7 +79,7 @@ function About() {
       </div>
 
       <div className="relative">
-        <div className="scroll-reveal mx-5 md:ml-20 mb-15">
+        <div className="scroll-reveal ml-5 md:ml-20 mb-15">
           <p
             className="text-[clamp(2.75rem,8vw,6.25rem)] leading-tight"
             style={{ fontFamily: YapariTrial.style.fontFamily }}
@@ -96,13 +96,13 @@ function About() {
             Experiences
           </h1>
           <p
-            className="max-w-full text-[clamp(0.9rem,1.8vw,1.5625rem)] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200 mb-3"
+            className="max-w-full text-[clamp(0.9rem,1.8vw,1.5625rem)] xl:text-[25px] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200 mb-3"
             style={{ fontFamily: GlacialRegular.style.fontFamily }}
           >
             ITS Creatives Committee 2025 - Present
           </p>
           <p
-            className="max-w-full text-[clamp(0.9rem,1.8vw,1.5625rem)] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
+            className="max-w-full text-[clamp(0.9rem,1.8vw,1.5625rem)] xl:text-[25px] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
             style={{ fontFamily: GlacialRegular.style.fontFamily }}
           >
             IT Olympiad (infographics) - October 2026
@@ -118,13 +118,13 @@ function About() {
           </h1>
           <div className="flex flex-wrap gap-3">
             <p
-              className="text-[clamp(0.9rem,1.8vw,1.5625rem)] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
+              className="text-[clamp(0.9rem,1.8vw,1.5625rem)] xl:text-[25px] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
             style={{ fontFamily: GlacialRegular.style.fontFamily }}
             >
               Typography
             </p>
             <p
-              className="text-[clamp(0.9rem,1.8vw,1.5625rem)] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
+              className="text-[clamp(0.9rem,1.8vw,1.5625rem)] xl:text-[25px] inline-block px-4 py-2 hover:bg-purple-900 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
             style={{ fontFamily: GlacialRegular.style.fontFamily }}
             >
               Brand Identity
@@ -141,13 +141,13 @@ function About() {
           </h1>
           <div className="flex flex-wrap gap-5">
             <p
-              className="hover:bg-purple-900 text-[clamp(0.9rem,1.8vw,1.5625rem)] inline-block px-4 py-2 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
+              className="hover:bg-purple-900 text-[clamp(0.9rem,1.8vw,1.5625rem)] xl:text-[25px] inline-block px-4 py-2 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
               style={{ fontFamily: GlacialRegular.style.fontFamily }}
             >
               canva
             </p>
             <p
-              className="hover:bg-purple-900 text-[clamp(0.9rem,1.8vw,1.5625rem)] inline-block px-4 py-2 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
+              className="hover:bg-purple-900 text-[clamp(0.9rem,1.8vw,1.5625rem)] xl:text-[25px] inline-block px-4 py-2 rounded-full border border-purple-400/40 bg-white/5 backdrop-blur-md uppercase tracking-widest text-purple-200"
               style={{ fontFamily: GlacialRegular.style.fontFamily }}
             >
               blender

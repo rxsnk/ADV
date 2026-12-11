@@ -49,7 +49,17 @@
   }
 
   .about-offset-large {
-    margin-left: clamp(2rem, 64vw, 100rem);
+    margin-left: clamp(2rem, calc(96vw - 15rem), 100rem);
+  }
+}
+
+@media (min-width: 1920px) {
+  .about-offset-medium {
+    margin-left: 62.5rem;
+  }
+
+  .about-offset-large {
+    margin-left: 100rem;
   }
 }
 

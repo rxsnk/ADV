@@ -41,18 +41,18 @@ function Contact() {
 
     return (
 
-        <div id="contact" className="mt-24 md:mt-40 xl:mt-95 scroll-mt-24 px-5">
+        <div id="contact" className="mt-24 md:mt-40 xl:mt-95 scroll-mt-24 px-5 xl:px-0">
 
         
            
-            <p className="text-[clamp(2.5rem,7.8vw,6.25rem)] text-left ml-0 md:ml-8 xl:ml-50 leading-[0.85] scroll-reveal" style={{ fontFamily: GlacialIndefference.style.fontFamily }}> NEED A FRESH</p>
-            <p className="text-[clamp(2.5rem,9vw,7.5rem)] text-left ml-0 md:ml-8 xl:ml-50 text-[#7B4DFF] leading-[0.85] mt-4 scroll-reveal" style={{ fontFamily: GlacialIndefference.style.fontFamily }}> DIGITAL LOOK?</p>
+            <p className="text-[clamp(2.5rem,7.8vw,6.25rem)] xl:text-[100px] text-left ml-0 md:ml-8 xl:ml-50 leading-[0.85] scroll-reveal" style={{ fontFamily: GlacialIndefference.style.fontFamily }}> NEED A FRESH</p>
+            <p className="text-[clamp(2.5rem,9vw,7.5rem)] xl:text-[120px] text-left ml-0 md:ml-8 xl:ml-50 text-[#7B4DFF] leading-[0.85] mt-4 scroll-reveal" style={{ fontFamily: GlacialIndefference.style.fontFamily }}> DIGITAL LOOK?</p>
 
-            <p className="text-[clamp(1.125rem,2.7vw,2.1875rem)] text-left ml-0 md:ml-8 xl:ml-50 leading-tight mt-5 tracking-wide scroll-reveal" style={{ fontFamily: YapariTrial.style.fontFamily }}> Drop a <span className="underline">line</span> and let&apos;s design!</p>
+            <p className="text-[clamp(1.125rem,2.7vw,2.1875rem)] xl:text-[35px] text-left ml-0 md:ml-8 xl:ml-50 leading-tight mt-5 tracking-wide scroll-reveal" style={{ fontFamily: YapariTrial.style.fontFamily }}> Drop a <span className="underline">line</span> and let&apos;s design!</p>
         
 
-        <div className="mx-auto mt-12 grid w-full max-w-[90rem] grid-cols-1 items-start gap-10 xl:grid-cols-[minmax(0,1fr)_minmax(0,42rem)]">
-        <div className="grid w-full grid-cols-1 text-center gap-8 sm:grid-cols-3 sm:gap-4 scroll-reveal">
+        <div className="items-right">
+        <div className="mt-12 grid w-full grid-cols-1 text-center gap-8 sm:grid-cols-3 sm:gap-4 scroll-reveal xl:mt-20 xl:mb-15 xl:flex xl:flex-row xl:justify-start xl:gap-25 xl:ml-80">
             <div className="flex flex-col items-center text-center">
                 <Image src="/images/instagram.png"
                 alt="instagram"
@@ -61,7 +61,7 @@ function Contact() {
                 priority>
                      </Image>
                 <p className="text-[25px] text-center mt-5" style={{ fontFamily: GlacialRegular.style.fontFamily }}> Instagram</p>
-                <a href="https://www.instagram.com/rxsnk_/" target="_blank" rel="noopener noreferrer" className="min-h-11 touch-manipulation inline-flex max-w-full items-center justify-center px-2 text-[15px] text-center hover:underline">rxsnk</a>
+                <a href="https://www.instagram.com/rxsnk_/" target="_blank" rel="noopener noreferrer" className="contact-social-link text-[15px] text-center hover:underline">rxsnk</a>
             </div>
 
             <div className="flex flex-col items-center text-center">
@@ -72,7 +72,7 @@ function Contact() {
                 priority>
                      </Image>
                 <p className="text-[25px] text-center mt-5" style={{ fontFamily: GlacialRegular.style.fontFamily }}> Gmail </p>
-                <a href="mailto:rexxa.ai07@gmail.com" className="min-h-11 touch-manipulation inline-flex max-w-full items-center justify-center break-all px-2 text-[15px] text-center hover:underline">rexxa.ai07@gmail.com</a>
+                <a href="mailto:rexxa.ai07@gmail.com" className="contact-social-link break-all text-[15px] text-center hover:underline">rexxa.ai07@gmail.com</a>
             </div>
 
             <div className="flex flex-col items-center text-center">
@@ -84,12 +84,12 @@ function Contact() {
                      </Image>
 
                 <p className="text-[25px] text-center mt-5" style={{ fontFamily: GlacialRegular.style.fontFamily }}> Telegram </p>
-                <a href="https://t.me/rexxa" target="_blank" rel="noopener noreferrer" className="min-h-11 touch-manipulation inline-flex max-w-full items-center justify-center px-2 text-[15px] text-center hover:underline">rexxa</a>
+                <a href="https://t.me/rexxa" target="_blank" rel="noopener noreferrer" className="contact-social-link text-[15px] text-center hover:underline">rexxa</a>
             </div>
         </div>
         
 
-        <div className="flex w-full flex-col items-center scroll-reveal">
+        <div className="mt-10 flex w-full flex-col items-center scroll-reveal xl:-mt-135 xl:ml-120">
           <form
             onSubmit={handleSubmit}
             className="w-full max-w-[42rem] rounded-3xl border border-white/10 bg-zinc-950/80 p-6 text-left shadow-2xl shadow-violet-950/30 backdrop-blur-md sm:p-8"
