@@ -1,0 +1,31 @@
+.blender-icon {
+  position: relative;
+  isolation: isolate;
+  animation: blender-enter 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.blender-icon canvas {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.blender-icon canvas:active {
+  cursor: grabbing;
+}
+
+@keyframes blender-enter {
+  from {
+    opacity: 0;
+    transform: translateX(5rem) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blender-icon {
+    animation: none;
+  }
+}

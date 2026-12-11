@@ -1,0 +1,503 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg>
+<metadata>
+Created by FontForge 20110222 at Fri Sep  9 09:40:23 2011
+ By www-data
+2011 Iconian Fonts - www.iconian.com
+</metadata>
+<defs>
+<font id="CapellaBold" horiz-adv-x="1169" >
+  <font-face 
+    font-family="Capella Bold"
+    font-weight="700"
+    font-variant="small-caps"
+    font-stretch="normal"
+    units-per-em="1000"
+    panose-1="0 0 0 0 0 0 0 0 0 0"
+    ascent="800"
+    descent="-200"
+    x-height="550"
+    cap-height="551"
+    bbox="-190 -167 2224 752"
+    underline-thickness="50"
+    underline-position="-75"
+    unicode-range="U+0020-2122"
+  />
+    <missing-glyph />
+    <glyph glyph-name="space" unicode=" " horiz-adv-x="537" 
+ />
+    <glyph glyph-name="space" unicode="&#xa0;" horiz-adv-x="537" 
+ />
+    <glyph glyph-name="FL0021h" unicode="!" horiz-adv-x="252" 
+d="M220 200v351h-172v-351h172zM219 143h-170v-143h170v143z" />
+    <glyph glyph-name="FL0022h" unicode="&#x22;" horiz-adv-x="476" 
+d="M259 525h183v-129l-86 -123h-97v252zM52 525h183v-129l-86 -123h-97v252z" />
+    <glyph glyph-name="FL0023h" unicode="#" horiz-adv-x="1190" 
+d="M489 261h223v26h-223v-26zM712 0v113h-223v-113h-191v113h-244v148h244v26h-244v148h244v116h191v-116h223v116h192v-116h251v-148h-251v-26h251v-148h-251v-113h-192z" />
+    <glyph glyph-name="FL0024h" unicode="$" 
+d="M686 145h249l10 7v47l-9 4h-250v-58zM243 352h253v62h-242l-11 -10v-52zM54 468q0 13 7 29t18 29t25.5 22t29.5 9h362v119h190v-119h448v-143h-448v-62h372q14 0 28 -9.5t24.5 -23t17 -28.5t6.5 -27v-175q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-368v-120h-190
+v120h-442v145h442v58h-363q-14 0 -28 10t-25.5 25t-18.5 31t-7 28v171z" />
+    <glyph glyph-name="FL0025h" unicode="%" horiz-adv-x="1238" 
+d="M449 201q15 0 30 9t26 22t18 28.5t7 28.5v173q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-315q-15 0 -30 -9t-26 -22t-18 -28.5t-7 -28.5v-173q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h315zM1122 0q15 0 30 9t26 22t18 28.5t7 28.5v173q0 13 -7 28.5t-18 28.5t-25.5 22
+t-29.5 9h-315q-15 0 -30 -9t-26 -22t-18 -28.5t-7 -28.5v-173q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h315zM576 0l287 550h-188l-283 -550h184zM237 405l11 10h101l9 -10l1 -57l-11 -12h-102l-9 11v58zM910 203l14 12h97l9 -11l1 -58l-7 -10h-104l-10 11v56z" />
+    <glyph glyph-name="FL0026h" unicode="&#x26;" 
+d="M243 150l11 -8l530 1v57h-541v-50zM975 200v-200h-841q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v169q0 12 7 28t18.5 30.5t25.5 24.5t28 10h7v112q0 13 7 28.5t18 28.5t25.5 22t29.5 9h675v-143h-555l-11 -8v-49h805v-150h-159z" />
+    <glyph glyph-name="FL0027h" unicode="'" horiz-adv-x="250" 
+d="M48 525h170v-129l-80 -123h-90v252z" />
+    <glyph glyph-name="FL0028h" unicode="(" horiz-adv-x="523" 
+d="M489 407v143h-359q-15 0 -29 -9t-25 -22t-17.5 -28.5t-6.5 -28.5v-374q0 -13 6.5 -28.5t17.5 -28.5t25 -22t29 -9h359v143h-241l-11 8v247l11 9h241z" />
+    <glyph glyph-name="FL0029h" unicode=")" horiz-adv-x="523" 
+d="M51 143h240l12 8v247l-12 9h-240v143h359q15 0 29 -9t25 -22t17.5 -28.5t6.5 -28.5v-374q0 -13 -6.5 -28.5t-17.5 -28.5t-25 -22t-29 -9h-359v143z" />
+    <glyph glyph-name="asterisk" unicode="*" horiz-adv-x="564" 
+d="M357 316l-67 67l-71 -65l-138 55l93 50l-129 15l57 89l123 -28l-18 72h169l-21 -74l132 29l49 -89l-132 -14l93 -53z" />
+    <glyph glyph-name="FL002Bh" unicode="+" horiz-adv-x="765" 
+d="M491 195v-96h-191v96h-247v144h246v93h191v-93h240v-144h-239z" />
+    <glyph glyph-name="FL002Ch" unicode="," horiz-adv-x="250" 
+d="M48 136h170v-129l-80 -123h-90v252z" />
+    <glyph glyph-name="FL002Dh" unicode="-" horiz-adv-x="765" 
+d="M53 176h677v130h-677v-130z" />
+    <glyph glyph-name="FL002Eh" unicode="." horiz-adv-x="250" 
+d="M48 125h170v-125h-170v125z" />
+    <glyph glyph-name="FL002Fh" unicode="/" horiz-adv-x="527" 
+d="M223 0l278 550h-182l-274 -550h178z" />
+    <glyph glyph-name="FL0030h" unicode="0" 
+d="M488 343h190v-143h-190v143zM245 151l11 -8h674l13 8v247l-13 9h-674l-11 -9v-247zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v374q0 13 7 28.5t18 28.5t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-374q0 -13 -7 -28.5t-18 -28.5t-25.5 -22
+t-29.5 -9h-920z" />
+    <glyph glyph-name="FL0031h" unicode="1" horiz-adv-x="1079" 
+d="M54 0h990v143h-397v407h-593v-143h402v-264h-402v-143z" />
+    <glyph glyph-name="FL0032h" unicode="2" 
+d="M251 200l-8 -4v-53h891v-143h-1080v261q0 11 6.5 26t17 28.5t24 23t27.5 9.5h816v51l-13 9h-878v142h1000q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-169q0 -12 -7 -28t-18.5 -30.5t-25.5 -24.5t-28 -10h-804z" />
+    <glyph glyph-name="FL0033h" unicode="3" 
+d="M932 142l13 8v50h-891v150h805v49l-12 8h-793v143h913q15 0 30 -9t26 -22t18 -28.5t7 -28.5v-112h7q14 0 28 -10t25.5 -24.5t18.5 -30.5t7 -28v-169q0 -13 -7 -28.5t-18 -28.5t-25.5 -22t-29.5 -9h-1000v142h878z" />
+    <glyph glyph-name="FL0034h" unicode="4" horiz-adv-x="1318" 
+d="M995 224v178l-361 -178h361zM995 77h-959l-5 20l909 453h240v-326h102v-147h-102v-77h-185v77z" />
+    <glyph glyph-name="FL0035h" unicode="5" 
+d="M54 0h1000q15 0 29.5 9t25.5 22t18 28.5t7 28.5v173q0 11 -6.5 26t-17 28.5t-24.5 23t-28 9.5h-815v60h891v143h-1080v-258q0 -12 7 -28t18.5 -30.5t25.5 -24.5t28 -10h803l9 -4v-46l-10 -7h-881v-143z" />
+    <glyph glyph-name="FL0036h" unicode="6" 
+d="M245 151l11 -8h675l10 6v51h-696v-49zM130 0q-14 0 -28 8.5t-24.5 21t-17 27.5t-6.5 28v377q0 13 7 28.5t18 29t25.5 22.5t29.5 9h1000v-144h-878l-11 -9v-51h889v-259q0 -13 -7 -28.5t-18 -28.5t-25.5 -22t-29.5 -9h-924z" />
+    <glyph glyph-name="FL0037h" unicode="7" horiz-adv-x="1413" 
+d="M360 0l1041 532l-5 19h-1342v-144h764l-757 -388l5 -19h294z" />
+    <glyph glyph-name="FL0038h" unicode="8" 
+d="M329 350h530v49l-12 8h-507l-11 -8v-49zM243 150l11 -8h678l13 8v50h-702v-50zM54 257q0 12 7 28t18.5 30.5t25.5 24.5t28 10h7v112q0 13 7 28.5t18 28.5t25.5 22t29.5 9h747q15 0 30 -9t26 -22t18 -28.5t7 -28.5v-112h7q14 0 28 -10t25.5 -24.5t18.5 -30.5t7 -28v-169
+q0 -13 -7 -28.5t-18 -28.5t-25.5 -22t-29.5 -9h-920q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v169z" />
+    <glyph glyph-name="FL0039h" unicode="9" 
+d="M247 350h696v48l-13 9h-674l-9 -7v-50zM1057 550q15 0 28.5 -8.5t24.5 -21t17.5 -27.5t6.5 -28v-377q0 -13 -7 -28.5t-18 -29t-25.5 -22.5t-29.5 -9h-1000v144h876l13 8v52h-889v259q0 13 7 28.5t18 28.5t25.5 22t29.5 9h923z" />
+    <glyph glyph-name="FL003Ah" unicode=":" horiz-adv-x="251" 
+d="M48 139h170v-139h-170v139zM49 334h170v-139h-170v139z" />
+    <glyph glyph-name="FL003Bh" unicode=";" horiz-adv-x="250" 
+d="M48 340h170v-141h-170v141zM48 142h170v-134l-80 -129h-90v263z" />
+    <glyph glyph-name="FL003Ch" unicode="&#x3c;" horiz-adv-x="857" 
+d="M547 551l-532 -275l535 -276h290l5 19l-495 257l495 256l-5 19h-293z" />
+    <glyph glyph-name="FL003Dh" unicode="=" horiz-adv-x="765" 
+d="M53 279h677v143h-677v-143zM53 110h677v143h-677v-143z" />
+    <glyph glyph-name="FL003Eh" unicode="&#x3e;" horiz-adv-x="857" 
+d="M327 551l533 -275l-536 -276h-290l-5 19l496 257l-496 256l5 19h293z" />
+    <glyph glyph-name="FL003Fh" unicode="?" 
+d="M212 143h190v-143h-190v143zM212 200v62q0 11 6.5 25.5t17 28t24.5 23t28 9.5h657v51l-13 9h-878v142h1000q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-169q0 -12 -7 -28t-18.5 -30.5t-25.5 -24.5t-28 -10h-843z" />
+    <glyph glyph-name="FL0040h" unicode="@" horiz-adv-x="1174" 
+d="M537 185l9 -10h103l8 10v59l-8 10h-101l-11 -10v-59zM437 50q-15 0 -30 8.5t-26 21t-18 27t-7 27.5v162q0 12 7 27t18.5 27.5t26.5 21t30 8.5h316q15 0 29.5 -8.5t26 -21t18.5 -27.5t7 -27v-100h100l14 8v199l-11 8h-190v-1h-495l-11 -8v-370l14 -9h249v-144h-371
+q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v502q0 13 6.5 28t17 28t24.5 21t29 8h931q15 0 29 -8t24.5 -21t17 -28t6.5 -28v-331q-2 -13 -9 -28.5t-18.5 -28.5t-25.5 -22t-29 -9z" />
+    <glyph glyph-name="FL0041h" unicode="A" horiz-adv-x="1480" 
+d="M1229 0h259q-622 550 -630 550h-212l-636 -550h258l84 75h791zM750 418l222 -195h-448z" />
+    <glyph glyph-name="FL0042h" unicode="B" 
+d="M1055 350h-7v112q0 13 -7 28.5t-18 28.5t-26 22t-30 9h-913v-550h1000q15 0 29.5 9t25.5 22t18 28.5t7 28.5v169q0 12 -7 28t-18.5 30.5t-25.5 24.5t-28 10zM243 200h702v-50l-13 -8h-689v58zM243 408h603l13 -9v-49h-616v58z" />
+    <glyph glyph-name="FL0043h" unicode="C" 
+d="M1134 407v143h-1000q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h1000v143h-878l-11 8v247l11 9h878z" />
+    <glyph glyph-name="FL0A95h" unicode="D" 
+d="M247 143h683l13 8v247l-13 9h-876v143h1000q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-374q0 -13 -7 -28.5t-18 -28.5t-25.5 -22t-29.5 -9h-1000v347h193v-204z" />
+    <glyph glyph-name="FL0045h" unicode="E" horiz-adv-x="1150" 
+d="M54 200h1061v148h-1061v-148zM54 0h1060v143h-1060v-143zM54 550v-143h1060v143h-1060z" />
+    <glyph glyph-name="FL0046h" unicode="F" horiz-adv-x="1150" 
+d="M54 0h190v200h871v148h-1061v-348zM54 550v-142h1060v142h-1060z" />
+    <glyph glyph-name="FL0067h" unicode="G" 
+d="M1134 407v143h-1000q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h1000v287h-193v-144h-685l-11 8v247l11 9h878z" />
+    <glyph glyph-name="FL0048h" unicode="H" horiz-adv-x="1149" 
+d="M1114 550h-191v-202h-679v202h-190v-550h190v200h679v-200h191v550z" />
+    <glyph glyph-name="FL0049h" unicode="I" horiz-adv-x="283" 
+d="M239 0h-191v551h191v-551z" />
+    <glyph glyph-name="FL004Ah" unicode="J" 
+d="M54 143h876l13 8v255h-422v144h613v-462q0 -13 -7 -28.5t-18 -28.5t-25.5 -22t-29.5 -9h-1000v143z" />
+    <glyph glyph-name="FL004Bh" unicode="K" horiz-adv-x="1126" 
+d="M245 551h-191v-551h191v200h179l396 -200h289l5 19l-499 257l499 256l-5 19h-289l-400 -203h-175v203z" />
+    <glyph glyph-name="FL004Ch" unicode="L" 
+d="M245 550h-191v-462q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h1000v143h-878l-11 8v399z" />
+    <glyph glyph-name="FL004Dh" unicode="M" horiz-adv-x="1491" 
+d="M309 550l-288 -550h189l185 359l248 -359h222l244 363l190 -363h188l-288 550h-162l-281 -409l-285 409h-162z" />
+    <glyph glyph-name="FL004Eh" unicode="N" horiz-adv-x="1279" 
+d="M54 550h201l804 -403v403h185v-550h-240l-765 383v-383h-185v550z" />
+    <glyph glyph-name="FL004Fh" unicode="O" 
+d="M1054 0q15 0 29.5 9t25.5 22t18 28.5t7 28.5v374q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-920q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h920zM245 398l11 9h674l13 -9v-247l-13 -8h-674l-11 8v247z" />
+    <glyph glyph-name="FL0050h" unicode="P" 
+d="M251 200l-8 -4v-196h-189v261q0 11 6.5 26t17 28.5t24 23t27.5 9.5h816v51l-13 9h-878v142h1000q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-169q0 -12 -7 -28t-18.5 -30.5t-25.5 -24.5t-28 -10h-804z" />
+    <glyph glyph-name="FL0051h" unicode="Q" 
+d="M1054 0q15 0 29.5 9t25.5 22t18 28.5t7 28.5v374q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-920q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h920zM365 284l-5 -20l236 -121h-340l-11 8v247l11 9h674l13 -9v-247l-13 -8
+l-268 141h-297z" />
+    <glyph glyph-name="FL0052h" unicode="R" 
+d="M1055 200q14 0 28 10t25.5 24.5t18.5 30.5t7 28v169q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-1000v-142h878l13 -9v-51h-816q-14 0 -27.5 -9.5t-24 -23t-17 -28.5t-6.5 -26v-261h189v196l8 5h186l399 -201h291l5 20l-363 180h286z" />
+    <glyph glyph-name="FL0053h" unicode="S" 
+d="M54 0h1000q15 0 29.5 9t25.5 22t18 28.5t7 28.5v173q0 11 -6.5 26t-17 28.5t-24.5 23t-28 9.5h-815v51l11 9h880v142h-1000q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-169q0 -12 7 -28t18.5 -30.5t25.5 -24.5t28 -10h803l9 -4v-46l-10 -7h-881v-143z" />
+    <glyph glyph-name="FL0054h" unicode="T" horiz-adv-x="1079" 
+d="M646 0v407h398v143h-990v-143h402v-407h190z" />
+    <glyph glyph-name="FL0055h" unicode="U" horiz-adv-x="1170" 
+d="M246 551h-192v-463q0 -13 7 -28.5t18 -28.5t26 -22t30 -9h920q15 0 29.5 9t25.5 22t18 28.5t7 28.5v463h-191v-400l-13 -8h-674l-11 8v400z" />
+    <glyph glyph-name="FL0056h" unicode="V" horiz-adv-x="1343" 
+d="M317 550l805 -403v403h186v-550h-241l-1056 531l5 19h301z" />
+    <glyph glyph-name="FL007Ch" unicode="W" horiz-adv-x="1530" 
+d="M54 0h238l482 418l479 -418h241v550h-186v-369q-419 369 -426 369h-211l-431 -373v373h-186v-550z" />
+    <glyph glyph-name="FL0078h" unicode="X" horiz-adv-x="1149" 
+d="M26 550l421 -276l-421 -274h284l274 189l280 -189h277l-415 274l414 277h-276l-280 -189l-274 188h-284z" />
+    <glyph glyph-name="FL0059h" unicode="Y" horiz-adv-x="1382" 
+d="M35 551l-5 -19l572 -292v-240h193v238l575 294l-4 19h-297l-369 -189l-368 189h-297z" />
+    <glyph glyph-name="FL007Ah" unicode="Z" horiz-adv-x="1437" 
+d="M1402 0v143h-762l761 389l-5 19h-1342v-144h764l-757 -388l5 -19h1336z" />
+    <glyph glyph-name="FL005Bh" unicode="[" horiz-adv-x="523" 
+d="M489 472v144h-359q-15 0 -29 -8.5t-25 -22t-17.5 -29t-6.5 -28.5v-495q0 -14 6.5 -29.5t17.5 -28.5t25 -22t29 -9h359v144h-241l-11 9v365l11 10h241z" />
+    <glyph glyph-name="FL005Ch" unicode="\" horiz-adv-x="527" 
+d="M322 0l-278 550h182l274 -550h-178z" />
+    <glyph glyph-name="FL005Dh" unicode="]" horiz-adv-x="523" 
+d="M51 88h240l12 9v365l-12 10h-240v144h359q15 0 29 -8.5t25 -22t17.5 -29t6.5 -28.5v-495q0 -14 -6.5 -29.5t-17.5 -28.5t-25 -22t-29 -9h-359v144z" />
+    <glyph glyph-name="FL005Eh" unicode="^" horiz-adv-x="1480" 
+d="M750 418l-480 -418h-259q622 550 630 550h212l636 -550h-258z" />
+    <glyph glyph-name="FL005Fh" unicode="_" horiz-adv-x="765" 
+d="M53 0h677v130h-677v-130z" />
+    <glyph glyph-name="FL0060h" unicode="`" horiz-adv-x="366" 
+d="M223 484h-186l123 -127h187z" />
+    <glyph glyph-name="a" unicode="a" horiz-adv-x="1480" 
+d="M436 148h626l-312 270zM853 550l636 -550h-1478q622 550 630 550h212z" />
+    <glyph glyph-name="FL0062h" unicode="b" 
+d="M1055 350h-7v112q0 13 -7 28.5t-18 28.5t-26 22t-30 9h-913v-550h1000q15 0 29.5 9t25.5 22t18 28.5t7 28.5v169q0 12 -7 28t-18.5 30.5t-25.5 24.5t-28 10zM243 200h702v-50l-13 -8h-689v58zM243 408h603l13 -9v-49h-616v58z" />
+    <glyph glyph-name="FL0063h" unicode="c" 
+d="M1134 407v143h-1000q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h1000v143h-878l-11 8v247l11 9h878z" />
+    <glyph glyph-name="FL0064h" unicode="d" 
+d="M54 550v-550h982q15 0 32 10t32 25t25 32t10 30v355q0 13 -10 30t-25 32t-32 25.5t-32 10.5h-982zM245 407h685l13 -9v-247l-13 -8h-685v264z" />
+    <glyph glyph-name="e" unicode="e" horiz-adv-x="1150" 
+d="M54 550h1060v-143h-871v-59h872v-148h-871v-57h870v-143h-1060v550z" />
+    <glyph glyph-name="FL0066h" unicode="f" horiz-adv-x="1150" 
+d="M54 550h1060v-143h-871v-59h872v-148h-871v-200h-190v550z" />
+    <glyph glyph-name="FL0047h" unicode="g" 
+d="M621 199h320v-56h-685l-11 8v247l11 9h878v143h-1000q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h1000v347h-513v-148z" />
+    <glyph glyph-name="FL0068h" unicode="h" horiz-adv-x="1149" 
+d="M1114 550h-191v-202h-679v202h-190v-550h190v200h679v-200h191v550z" />
+    <glyph glyph-name="FL0069h" unicode="i" horiz-adv-x="1079" 
+d="M54 0h990v143h-398v264h398v143h-990v-143h402v-264h-402v-143z" />
+    <glyph glyph-name="FL006Ah" unicode="j" 
+d="M54 143h876l13 8v255h-342v144h533v-462q0 -13 -7 -28.5t-18 -28.5t-25.5 -22t-29.5 -9h-1000v143z" />
+    <glyph glyph-name="FL006Bh" unicode="k" horiz-adv-x="1126" 
+d="M245 551h-191v-551h191v200h179l396 -200h289l5 19l-499 257l499 256l-5 19h-289l-400 -203h-175v203z" />
+    <glyph glyph-name="l" unicode="l" horiz-adv-x="1079" 
+d="M54 550h190v-407h800v-143h-990v550z" />
+    <glyph glyph-name="FL006Dh" unicode="m" horiz-adv-x="1530" 
+d="M1494 550h-238l-482 -418l-479 418h-241v-550h186v369q418 -369 426 -369h211l431 372v-372h186v550z" />
+    <glyph glyph-name="n" unicode="n" horiz-adv-x="1279" 
+d="M54 550h201l804 -403v403h185v-550h-240l-765 383v-383h-185v550z" />
+    <glyph glyph-name="FL006Fh" unicode="o" 
+d="M1054 0q15 0 29.5 9t25.5 22t18 28.5t7 28.5v374q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-920q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h920zM245 398l11 9h674l13 -9v-247l-13 -8h-674l-11 8v247z" />
+    <glyph glyph-name="FL0070h" unicode="p" 
+d="M1055 200q14 0 28 10t25.5 24.5t18.5 30.5t7 28v169q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-1000v-550h189v200h812zM242 408h690l13 -9v-51h-703v60z" />
+    <glyph glyph-name="FL0072h" unicode="q" horiz-adv-x="1174" 
+d="M1198 0l-79 55l2 2q6 6 10 11.5t4 19.5v374q0 13 -7 28.5t-18 28.5t-26 22t-30 9h-920q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-374q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h1064zM365 284l-5 -20l236 -121h-340l-11 8v247l11 9h675l13 -9v-247l-12 -7l-269 140
+h-298z" />
+    <glyph glyph-name="FL0071h" unicode="r" 
+d="M836 0h291l5 20l-363 180h286q14 0 28 10t25.5 24.5t18.5 30.5t7 28v169q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-1000v-550h189v199h197zM242 408h690l13 -9v-51h-703v60z" />
+    <glyph glyph-name="s" unicode="s" 
+d="M54 0h1000q15 0 29.5 9t25.5 22t18 28.5t7 28.5v173q0 11 -6.5 26t-17 28.5t-24.5 23t-28 9.5h-815v51l11 9h880v142h-1000q-15 0 -29.5 -9t-25.5 -22t-18 -28.5t-7 -28.5v-169q0 -12 7 -28t18.5 -30.5t25.5 -24.5t28 -10h803l9 -4v-46l-10 -7h-881v-143z" />
+    <glyph glyph-name="FL0074h" unicode="t" horiz-adv-x="1079" 
+d="M646 0v407h398v143h-990v-143h402v-407h190z" />
+    <glyph glyph-name="FL0075h" unicode="u" horiz-adv-x="1170" 
+d="M246 551h-192v-463q0 -13 7 -28.5t18 -28.5t26 -22t30 -9h920q15 0 29.5 9t25.5 22t18 28.5t7 28.5v463h-191v-400l-13 -8h-674l-11 8v400z" />
+    <glyph glyph-name="FL0076h" unicode="v" horiz-adv-x="1480" 
+d="M11 550q622 -550 630 -550h212l636 550h-258l-481 -418l-480 418h-259z" />
+    <glyph glyph-name="FL0057h" unicode="w" horiz-adv-x="1491" 
+d="M1200 0l288 550h-188l-187 -359l-247 359h-222l-244 -363l-189 363h-189l288 -550h162l282 409l284 -409h162z" />
+    <glyph glyph-name="FL0079h" unicode="x" horiz-adv-x="1382" 
+d="M35 551l-5 -19l500 -255l-500 -258l5 -19h305l360 190l358 -190h308l4 19l-497 258l497 255l-4 19h-308l-358 -189l-358 189h-307z" />
+    <glyph glyph-name="FL007Bh" unicode="y" 
+d="M247 350h697v200h190v-462q0 -13 -7 -28.5t-18 -29t-25.5 -22.5t-29.5 -9h-1000v144h876l13 8v52h-888v347h192v-200z" />
+    <glyph glyph-name="FL005Ah" unicode="z" horiz-adv-x="1358" 
+d="M1323 0v143h-719l718 390l-5 18h-1263v-144h720l-713 -389l5 -18h1257z" />
+    <glyph glyph-name="FL007Eh" unicode="{" horiz-adv-x="523" 
+d="M486 536v145h-359q-15 0 -28.5 -8.5t-24 -21t-16.5 -28t-6 -28.5v-627q0 -14 6.5 -29.5t17.5 -28.5t25 -22t29 -9h359v144h-241l-14 9v494l12 10h240z" />
+    <glyph glyph-name="FL007Dh" unicode="|" horiz-adv-x="250" 
+d="M48 677h170v-796h-170v796z" />
+    <glyph glyph-name="FL007Fh" unicode="}" horiz-adv-x="523" 
+d="M51 23h241l14 9v494l-12 10h-240v145h359q15 0 28.5 -8.5t24 -21t16.5 -28t6 -28.5v-627q0 -14 -6.5 -29.5t-17.5 -28.5t-25 -22t-29 -9h-359v144z" />
+    <glyph glyph-name="FL0080h" unicode="~" horiz-adv-x="661" 
+d="M307 176l-38 37l-37 -36h-194l129 127h206l37 -38l37 37h194l-128 -127h-206z" />
+    <glyph glyph-name="FL0081h" horiz-adv-x="228" 
+ />
+    <glyph glyph-name="FL20ACh" unicode="&#x20ac;" horiz-adv-x="1223" 
+d="M54 264h236v22h-236v109h236v67q0 13 7 28.5t18 28.5t25.5 22t29.5 9h818v-143h-695l-12 -9v-3h455v-109h-455v-22h455v-109h-455v-4l12 -8h695v-143h-818q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v67h-236v109z" />
+    <glyph glyph-name="FL201Ah" unicode="&#x201a;" horiz-adv-x="250" 
+d="M48 136h170v-129l-80 -123h-90v252z" />
+    <glyph glyph-name="FL0192h" unicode="&#x192;" 
+d="M130 550q-14 0 -28 -8.5t-24.5 -21t-17 -27.5t-6.5 -28v-377q0 -13 7 -28.5t18 -29t25.5 -22.5t29.5 -9h1000v144h-878l-11 8v52h889v259q0 13 -7 28.5t-18 28.5t-25.5 22t-29.5 9h-924zM245 398l11 9h675l10 -7v-50h-696v48z" />
+    <glyph glyph-name="FL201Eh" unicode="&#x201e;" horiz-adv-x="476" 
+d="M259 136h183v-129l-86 -123h-97v252zM52 137h183v-129l-86 -123h-97v252z" />
+    <glyph glyph-name="FL2026h" unicode="&#x2026;" horiz-adv-x="846" 
+d="M314 125h188v-125h-188v125zM576 125h187v-125h-187v125zM53 125h188v-125h-188v125z" />
+    <glyph glyph-name="FL2020h" unicode="&#x2020;" horiz-adv-x="765" 
+d="M294 0v287h-241v148h241v116h189v-116h247v-148h-247v-287h-189z" />
+    <glyph glyph-name="FL2021h" unicode="&#x2021;" horiz-adv-x="765" 
+d="M294 0v113h-241v148h241v26h-241v148h241v116h189v-116h247v-148h-247v-26h247v-148h-247v-113h-189z" />
+    <glyph glyph-name="FL02C6h" unicode="&#x2c6;" horiz-adv-x="514" 
+d="M367 483l127 -127h-191l-37 37l-37 -37h-191l127 127h202z" />
+    <glyph glyph-name="FL2030h" unicode="&#x2030;" horiz-adv-x="1720" 
+d="M1602 0q16 0 30.5 9t26 22t18.5 28.5t7 28.5v173q0 13 -7 28.5t-18 28.5t-26 22t-30 9h-316q-13 0 -26 -6.5t-23.5 -17t-18.5 -23.5t-12 -25q-3 12 -11 25t-18.5 23.5t-23 17t-25.5 6.5h-316q-15 0 -30 -9t-26.5 -22t-18.5 -28.5t-7 -28.5v-173q0 -13 7 -28.5t18.5 -28.5
+t26 -22t29.5 -9h316q13 0 26 6.5t23.5 16.5t18.5 23t11 25q4 -12 12 -25t18.5 -23t23 -16.5t25.5 -6.5h316zM451 201q16 0 30.5 9t26 22t18.5 28.5t7 28.5v173q0 13 -7 28.5t-18 28.5t-26 22t-30 9h-316q-15 0 -30 -9t-26.5 -22t-18.5 -28.5t-7 -28.5v-173q0 -13 7 -28.5
+t18.5 -28.5t26 -22t29.5 -9h316zM579 0l289 550h-189l-285 -550h185zM238 405l11 10h102l9 -10l1 -57l-11 -12h-103l-9 11v58zM1390 204l10 10h102l9 -10l1 -57l-11 -12h-103l-8 11v58zM916 203l13 12h98l10 -11l1 -58l-8 -10h-105l-9 11v56z" />
+    <glyph glyph-name="FL0160h" unicode="&#x160;" 
+d="M486 604l-131 146h198l38 -43l38 43h198l-131 -146h-210zM54 144h881l10 8v47l-9 4h-803q-14 0 -28 10t-25.5 25t-18.5 31t-7 28v170q0 13 7 29t18 29t25.5 22t29.5 9h1000v-143h-880l-11 -10v-51h815q14 0 28 -9.5t24.5 -23t17 -28.5t6.5 -27v-175q0 -14 -7 -29.5
+t-18 -28.5t-25.5 -22t-29.5 -9h-1000v144z" />
+    <glyph glyph-name="FL2039h" unicode="&#x2039;" horiz-adv-x="335" 
+d="M44 274l258 -229v191l-56 37l56 34v192z" />
+    <glyph glyph-name="FL0152h" unicode="&#x152;" horiz-adv-x="1999" 
+d="M247 151l12 -8h633v264h-633l-12 -9v-247zM1962 550v-143h-879v-59h880v-148h-879v-57h878v-143h-1827q-15 0 -29.5 9t-26 22t-18.5 28.5t-7 28.5v374q0 13 7 28.5t18.5 28.5t26 22t29.5 9h1827z" />
+    <glyph glyph-name="FL017Dh" unicode="&#x17d;" horiz-adv-x="1437" 
+d="M624 604l-132 146h199l38 -43l38 43h199l-132 -146h-210zM640 144h762v-144h-1336l-5 19l757 393h-764v145h1342l5 -19z" />
+    <glyph glyph-name="FL2018h" unicode="&#x2018;" horiz-adv-x="250" 
+d="M48 525h170v-129l-80 -123h-90v252z" />
+    <glyph glyph-name="FL2019h" unicode="&#x2019;" horiz-adv-x="250" 
+d="M218 273h-170v129l80 123h90v-252z" />
+    <glyph glyph-name="FL201Ch" unicode="&#x201c;" horiz-adv-x="476" 
+d="M259 525h183v-129l-86 -123h-97v252zM52 525h183v-129l-86 -123h-97v252z" />
+    <glyph glyph-name="FL201Dh" unicode="&#x201d;" horiz-adv-x="476" 
+d="M235 273h-183v129l86 123h97v-252zM442 273h-183v129l86 123h97v-252z" />
+    <glyph glyph-name="FL2022h" unicode="&#x2022;" horiz-adv-x="826" 
+d="M791 396v-261l-27 -19h-684l-27 19v261l27 20h684z" />
+    <glyph glyph-name="FL2013h" unicode="&#x2013;" horiz-adv-x="765" 
+d="M53 176h677v130h-677v-130z" />
+    <glyph glyph-name="FL2014h" unicode="&#x2014;" horiz-adv-x="1150" 
+d="M54 176h1061v130h-1061v-130z" />
+    <glyph glyph-name="FL02DCh" unicode="&#x2dc;" horiz-adv-x="661" 
+d="M307 356l-38 37l-37 -36h-194l129 127h206l37 -38l37 37h194l-128 -127h-206z" />
+    <glyph glyph-name="FL04E5h" unicode="&#x2122;" horiz-adv-x="1069" 
+d="M565 142v168l-53 16l-3 -99l-98 104l1 -56q-21 47 -74 47h-7q-7 0 -16 -5q-67 -39 -67 -149q13 -39 67 -39h9t9 1q4 1 10 1q49 0 70 94l2 -99l50 6v55q46 -56 88 -56zM124 326l-54 -12l-18 -192l63 23l3 58v-6q16 -80 75 -80q10 0 20 1.5t24 10.5l-2 58q-18 -18 -42 -18
+q-23 0 -23 22q0 29 23 58q14 18 32 18q9 0 28 -8l9 69q-125 -20 -142 -85zM950 148v167l-50 16l-6 -97l-97 104l5 -205l47 7v55q49 -58 89 -58zM794 133l-2 140q-11 60 -53 60q-19 0 -33 -14q-62 -77 -69 -173h55q21 35 32 35q14 0 31 -32zM643 331l-53 -10l-20 -190l64 18z
+M1036 316l-63 15l-9 -149l48 -5zM364 232q0 -10 -2 -19.5t-10 -19.5q-20 -12 -35 -12q-13 0 -13 29v10q15 42 37 42q9 0 19 -16q4 -6 4 -14zM1027 142l-44 20l-40 -26l37 -37zM730 256l7 -17h-17zM356 196q-2 -2 -3 -2z" />
+    <glyph glyph-name="FL0161h" unicode="&#x161;" 
+d="M486 604l-131 146h198l38 -43l38 43h198l-131 -146h-210zM54 144h881l10 8v47l-9 4h-803q-14 0 -28 10t-25.5 25t-18.5 31t-7 28v170q0 13 7 29t18 29t25.5 22t29.5 9h1000v-143h-880l-11 -10v-51h815q14 0 28 -9.5t24.5 -23t17 -28.5t6.5 -27v-175q0 -14 -7 -29.5
+t-18 -28.5t-25.5 -22t-29.5 -9h-1000v144z" />
+    <glyph glyph-name="FL203Ah" unicode="&#x203a;" horiz-adv-x="335" 
+d="M309 274l-259 -229v191l56 37l-56 34v192z" />
+    <glyph glyph-name="FL0153h" unicode="&#x153;" horiz-adv-x="1999" 
+d="M247 151l12 -8h633v264h-633l-12 -9v-247zM1962 550v-143h-879v-59h880v-148h-879v-57h878v-143h-1827q-15 0 -29.5 9t-26 22t-18.5 28.5t-7 28.5v374q0 13 7 28.5t18.5 28.5t26 22t29.5 9h1827z" />
+    <glyph glyph-name="FL017Eh" unicode="&#x17e;" horiz-adv-x="1437" 
+d="M624 604l-132 146h199l38 -43l38 43h199l-132 -146h-210zM640 144h762v-144h-1336l-5 19l757 393h-764v145h1342l5 -19z" />
+    <glyph glyph-name="FL0178h" unicode="&#x178;" horiz-adv-x="1382" 
+d="M435 751h191v-144h-191v144zM772 751h191v-144h-191v144zM602 242l-572 296l5 19h297l368 -191l369 191h297l4 -19l-575 -298v-240h-193v242z" />
+    <glyph glyph-name="FL00A1h" unicode="&#xa1;" horiz-adv-x="252" 
+d="M48 350v-351h172v351h-172zM49 407h170v143h-170v-143z" />
+    <glyph glyph-name="FL00A2h" unicode="&#xa2;" 
+d="M245 153l11 -8h287v268h-287l-11 -10v-250zM54 468q0 13 7 29t18 29t25.5 22t29.5 9h409v119h190v-119h401v-144h-401v-268h401v-145h-401v-120h-190v120h-409q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v379z" />
+    <glyph glyph-name="FL00A9h" unicode="&#xa3;" horiz-adv-x="1164" 
+d="M315 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v112h-181v150h267v112q0 13 7 28.5t18 28.5t25.5 22t29.5 9h248v-142h-128l-11 -9v-49h337v-150h-423v-50l11 -8h694v-142h-814z" />
+    <glyph glyph-name="FL00A4h" unicode="&#xa4;" horiz-adv-x="1382" 
+d="M1072 0h294l4 19l-328 169v176l328 168l-4 19h-297l-129 -66v0q0 1 -1 1h2q-5 1 -14 1h-470l-125 64h-297l-5 -19l310 -159v-195l-310 -159l5 -19h294l146 75h450zM588 318l22 16h180l20 -17l1 -82l-20 -19h-184l-19 18v84z" />
+    <glyph glyph-name="FL00A5h" unicode="&#xa5;" horiz-adv-x="1382" 
+d="M257 163h345v21h-345v109h240l-467 239l5 19h297l368 -189l369 189h297l4 -19l-467 -239h240v-109h-348v-21h348v-109h-348v-54h-193v54h-345v109z" />
+    <glyph glyph-name="FL00A6h" unicode="&#xa6;" horiz-adv-x="254" 
+d="M222 301l-1 250h-172v-250h173zM221 243h-173v-243h173v243z" />
+    <glyph glyph-name="FL00A7h" unicode="&#xa7;" horiz-adv-x="1382" 
+d="M930 75q59 7 83.5 35t28.5 69v185l328 168l-4 19h-297l-129 -66v0q0 1 -1 1h2q-5 1 -14 1h-475q-48 -17 -73.5 -44t-38.5 -62v-203l-310 -159l5 -19h294l146 75h455zM588 318l22 16h180l20 -17l1 -82l-20 -19h-184l-19 18v84z" />
+    <glyph glyph-name="FL00A8h" unicode="&#xa8;" horiz-adv-x="600" 
+d="M380 482h186v-125h-186v125zM53 482h185v-125h-185v125z" />
+    <glyph glyph-name="FL00A3h" unicode="&#xa9;" horiz-adv-x="1361" 
+d="M1326 310q0 23 -81 54q31 12 31 44v19l-145 34q12 15 12 42l-23 23h-190l8 43l-72 8l-158 -28l7 22l-45 31l-150 -68l-73 44q-47 -18 -103 -87l-88 28h-6q-46 0 -49 -104l-96 8l-11 -61l38 -41l-81 -12l13 -55l78 -33l-39 -29q0 -44 35 -46l108 -17l-11 -12v-43l211 -15
+l-7 -32l39 -21l195 28v-41l38 -10l154 72l49 -43l50 10l77 76q26 -14 45.5 -20.5t37.5 -6.5q32 0 44 23l7 78l73 -12q37 11 37 44v6q0 5 -0.5 8.5t-4.5 7.5h1l-34 39h56l20 37q3 3 3 8zM1236 208l-108 15v-2l-39 14l-37 -25l37 -31l38 31l-6 -89l-100 29l-82 -88l-72 42
+l-148 -66l3 12l-32 39l-190 -34l22 47l-213 7l60 39l-188 37l78 33l-124 57l86 7l-70 81l-4 12l102 -6l15 96q43 -24 72 -24q16 0 28 8l83 79l63 -43l151 68l5 -2l9 -51l208 29l-15 -49h199l-57 -38l199 -40l-96 -26l147 -67l-105 -8q35 -37 55.5 -59.5t25.5 -33.5zM719 218
+v138l-49 13l-4 -79l-86 85l1 -49q-20 38 -65 38h-9v-18q-1 5 -3 11t-5 6q-33 -17 -49 -49.5t-16 -77.5q14 -32 62 -32h10q6 0 11 1h-1h1q0 1 2 1q43 0 63 72l2 -77l45 8v41q43 -44 79 -44zM326 368l-51 -10l-17 -160l58 17l3 41q17 -63 68 -63q7 0 18 3q3 1 11 2.5t13 2.5
+l-5 52q-11 -7 -20 -9t-17 -2q-21 0 -21 14q0 23 20 45q16 15 30 15q3 0 6.5 -1t19.5 -8l6 63q-103 -15 -126 -60zM1063 222v137l-47 15l-6 -80l-85 85l3 -170l46 2v44q43 -44 77 -44zM926 207l-3 116q-13 50 -49 50q-8 0 -14 -1t-13 -5q-57 -72 -66 -150h48q19 29 32 29
+q12 0 25 -27zM790 373l-52 -10l-18 -157l60 14zM1140 359l-59 15l-8 -127l46 -4zM537 291q0 -18 -9 -31q-11 -5 -18.5 -6.5t-11.5 -1.5q-13 0 -13 20v4q15 35 32 35q10 0 16 -11q4 -4 4 -9zM866 306l3 -8h-8z" />
+    <glyph glyph-name="FL00AAh" unicode="&#xaa;" horiz-adv-x="760" 
+d="M262 342h246l-122 100zM442 529l326 -275h-757q32 27 63.5 54.5t60.5 52.5t54 46.5t43 36.5q49 42 74 63.5t30 21.5h106z" />
+    <glyph glyph-name="FL00ABh" unicode="&#xab;" horiz-adv-x="593" 
+d="M288 274l271 -229v191l-60 37l60 34v192zM46 275l270 -230v192l-59 37l59 34v192z" />
+    <glyph glyph-name="FL00ACh" unicode="&#xac;" horiz-adv-x="764" 
+d="M729 95h-190v95h-486v139h676v-234z" />
+    <glyph glyph-name="FL00ADh" unicode="&#xad;" horiz-adv-x="594" 
+d="M53 177l507 -1v129h-507v-128z" />
+    <glyph glyph-name="FL00AEh" unicode="&#xae;" horiz-adv-x="1308" 
+d="M437 284q0 1 2 3l-2 -2v-1zM361 218q-13 0 -18 2q7 -4 18 -4h3q3 0 7 2h-10zM835 347q-30 -38 -43 -72l48 74q-2 -1 -3 -1t-2 -1zM924 319q49 -60 79 -78l-80 79l1 -22v21zM1073 267l14 74l-11 2l-5 -76h2zM472 228q-37 0 -37 44v4q-2 -8 -2.5 -17.5t-0.5 -20.5
+q6 -12 38 -12h8q4 0 9 1q1 0 2.5 0.5t3.5 0.5q13 0 22 13q-27 -13 -43 -13zM1004 240q6 -4 9 -5v107l-2 1zM260 230l8 2l7 106l-4 -1zM846 349l28 -68l-1 39v-3q-7 32 -26 32h-1zM343 317q25 21 47 21h5l1 4q-82 -15 -82 -63q0 -6 1 -8q0 -2 0.5 -4.5t0.5 -4.5v3q0 -4 1 -5
+q1 28 26 57zM722 236l10 3l6 105l-4 -1zM534 289q1 5 2 9.5t2 10.5q-11 31 -48 31h-8v13q-2 -11 -5 -14l4 2q-33 -18 -44 -56q20 48 54 48q24 0 38 -24l-1 1q6 -8 6 -20v-1zM580 313q29 -35 51 -56t39 -27v106l-4 1l-4 -102l-83 82l1 -22v18zM835 269q11 0 21.5 -7t18.5 -21
+l-1 33h-83q-6 -17 -9 -35h9q21 30 44 30zM1281 288l-100 -7q54 -57 54 -80q0 1 -0.5 -1.5t-3.5 -19.5l-108 16l-7 -106l-115 33l-82 -90l-80 45l-182 -81l13 47l-16 19l-222 -39l27 56l-250 8l72 48l-206 41l101 41l-120 57l3 20l88 5l-43 52l-15 47l114 -8l18 111
+q64 -40 89 -40q10 0 12 1l97 94l67 -47l149 67l27 -11l7 -41l221 32l-17 -55h245l-75 -50l168 -33l23 -36h-27l-52 -14l106 -48z" />
+    <glyph glyph-name="FL00AFh" unicode="&#xaf;" horiz-adv-x="765" 
+d="M53 355h677v130h-677v-130z" />
+    <glyph glyph-name="FL00B0h" unicode="&#xb0;" horiz-adv-x="250" 
+d="M48 482h170v-125h-170v125z" />
+    <glyph glyph-name="FL00B1h" unicode="&#xb1;" horiz-adv-x="765" 
+d="M300 160h191v99h239v147h-240v95h-191v-95h-246v-147h247v-99zM53 0h677v147h-677v-147z" />
+    <glyph glyph-name="FL00B2h" unicode="&#xb2;" horiz-adv-x="627" 
+d="M156 349v-16h437v-79h-540v130q0 7 3.5 15.5t9.5 15.5t13.5 11.5t15.5 4.5h393v18l-2 1h-433v79h495q8 0 16 -5t14.5 -12t10.5 -15.5t4 -15.5v-81q0 -6 -4 -15t-11 -17t-15 -13.5t-15 -5.5h-392z" />
+    <glyph glyph-name="FL00B3h" unicode="&#xb3;" horiz-adv-x="627" 
+d="M486 333l2 1v15h-435v83h393v15l-2 2h-391v80h453q8 0 16 -5t14.5 -12t10.5 -15.5t4 -15.5v-49q7 -1 14.5 -6.5t13.5 -13t10 -15.5t4 -14v-81q0 -8 -4 -16t-10.5 -15.5t-14.5 -12t-16 -4.5h-495v79h433z" />
+    <glyph glyph-name="FL00B4h" unicode="&#xb4;" horiz-adv-x="366" 
+d="M160 484h187l-124 -127h-186z" />
+    <glyph glyph-name="FL00B5h" unicode="&#xb5;" horiz-adv-x="1170" 
+d="M944 398l-13 9h-674l-11 -9v-399h-192v463q0 13 7 28.5t18 28.5t26 22t30 9h920q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-463h-191v399z" />
+    <glyph glyph-name="FL00B6h" unicode="&#xb6;" horiz-adv-x="1001" 
+d="M779 412l-199 -1v-575h-188v366h-259q-14 0 -28.5 10t-25.5 25t-18 31t-7 28v170q0 13 7 29t18 29t25 22t29 9h833v-719h-187v576z" />
+    <glyph glyph-name="FL00B7h" unicode="&#xb7;" horiz-adv-x="251" 
+d="M49 300h170v-125h-170v125z" />
+    <glyph glyph-name="FL00B8h" unicode="&#xb8;" horiz-adv-x="273" 
+d="M239 -155h-429v131h241v99h188v-230z" />
+    <glyph glyph-name="FL00B9h" unicode="&#xb9;" horiz-adv-x="582" 
+d="M52 253h495v79h-193v196h-302v-80h197v-116h-197v-79z" />
+    <glyph glyph-name="FL00BAh" unicode="&#xba;" horiz-adv-x="549" 
+d="M435 196q15 0 29 8.5t25.5 21.5t18 28t6.5 28v168q0 13 -6.5 28t-17.5 28t-25 21.5t-29 8.5h-305q-15 0 -29 -8.5t-25.5 -21.5t-18 -28t-6.5 -28v-168q0 -13 6.5 -28t17.5 -28t25 -21.5t29 -8.5h305zM230 395l11 9h97l9 -9l1 -56l-11 -11h-98l-9 10v57z" />
+    <glyph glyph-name="FL00BBh" unicode="&#xbb;" horiz-adv-x="593" 
+d="M323 274l-270 -229v191l58 37l-58 34v192zM565 275l-270 -230v192l58 37l-58 34v192z" />
+    <glyph glyph-name="FL00BCh" unicode="&#xbc;" horiz-adv-x="1282" 
+d="M1092 124v73l-150 -73h150zM874 550l-254 -488l449 225h127v-163h51v-86h-51v-38h-104v38h-475l-3 12l-27 -50h-184l136 264h-485v83h202v121h-202v83h310v-204h199v-37l123 240h188z" />
+    <glyph glyph-name="FL00BDh" unicode="&#xbd;" horiz-adv-x="1305" 
+d="M875 550l-139 -263h488q8 0 16.5 -5t15 -12.5t10.5 -16.5t4 -16v-85q0 -7 -4.5 -16t-11 -17t-15 -13.5t-15.5 -5.5h-401v-18h447v-82h-553v136q0 7 3.5 15.5t9.5 16t14 12.5t16 5h403v18l-2 1h-444v43l-130 -247h-184l136 264h-485v83h202v121h-202v83h310v-204h199v-37
+l123 240h189z" />
+    <glyph glyph-name="FL00BEh" unicode="&#xbe;" horiz-adv-x="1321" 
+d="M1131 124v73l-150 -73h150zM1131 38h-476l-3 12l-26 -50h-185l141 271q-10 -7 -21 -7h-507v83h444l2 1v16h-446v86h403v16l-2 2h-401v83h464q8 0 16.5 -5t15 -12.5t10.5 -16.5t4 -16v-51q7 -1 15 -6.5t14 -13.5t10 -16.5t4 -14.5v-78l118 229h188l-255 -488l449 225h128
+v-163h51v-86h-51v-38h-104v38z" />
+    <glyph glyph-name="FL00BFh" unicode="&#xbf;" 
+d="M975 407h-189v143h189v-143zM975 350v-62q0 -12 -6.5 -26.5t-17 -28t-24 -22.5t-27.5 -9h-657v-52l11 -8h880v-142h-1000q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v169q0 12 7 28t18.5 30.5t25.5 24.5t28 10h842z" />
+    <glyph glyph-name="FL00C0h" unicode="&#xc0;" horiz-adv-x="1480" 
+d="M1229 0h259q-622 556 -630 556h-212l-636 -556h258l84 76h791zM750 422l222 -196h-448zM789 751h-199l132 -146h199z" />
+    <glyph glyph-name="FL00C1h" unicode="&#xc1;" horiz-adv-x="1480" 
+d="M710 751h199l-132 -146h-199zM526 226h448l-224 196zM1146 76h-791l-85 -76h-259q622 556 630 556h212l636 -556h-258z" />
+    <glyph glyph-name="FL00C2h" unicode="&#xc2;" horiz-adv-x="1480" 
+d="M524 226h448l-222 196zM854 750l132 -146h-199l-38 42l-39 -42h-199l132 146h211zM1229 0l-86 76h-791l-84 -76h-258l636 556h212q8 0 630 -556h-259z" />
+    <glyph glyph-name="FL00C3h" unicode="&#xc3;" horiz-adv-x="1480" 
+d="M524 226h448l-222 196zM724 602l-39 42l-38 -41h-198l131 146h212l37 -44l39 43h198l-132 -146h-210zM1229 0l-86 76h-791l-84 -76h-258l636 556h212q8 0 630 -556h-259z" />
+    <glyph glyph-name="FL00C4h" unicode="&#xc4;" horiz-adv-x="1480" 
+d="M480 751h191v-144h-191v144zM817 751h191v-144h-191v144zM524 226h448l-222 196zM1229 0l-86 76h-791l-84 -76h-258l636 556h212q8 0 630 -556h-259z" />
+    <glyph glyph-name="FL00C5h" unicode="&#xc5;" horiz-adv-x="1480" 
+d="M656 752h191v-144h-191v144zM524 226h448l-222 197zM1229 0l-86 76h-791l-84 -76h-258l636 556h212q8 0 630 -556h-259z" />
+    <glyph glyph-name="FL00C6h" unicode="&#xc6;" horiz-adv-x="2259" 
+d="M754 418q-77 -66 -132 -113t-92 -78.5t-59 -50t-34 -28.5h631zM858 550l292 -252v252h1073v-143h-881v-59h882v-148h-881v-57h880v-143h-2212q625 550 634 550h213z" />
+    <glyph glyph-name="FL00C7h" unicode="&#xc7;" 
+d="M806 0v-165h-443v140h249v25h-478q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v377q0 13 7 29t18 29.5t25.5 22.5t29.5 9h1000v-145h-878l-11 -9v-249l11 -9h878v-144h-328z" />
+    <glyph glyph-name="FL00C8h" unicode="&#xc8;" horiz-adv-x="1150" 
+d="M53 203h1061v149h-1061v-149zM1114 412v144h-1060v-144h1060zM54 0h1060v144h-1060v-144zM604 751h-197l131 -146h197z" />
+    <glyph glyph-name="FL00C9h" unicode="&#xc9;" horiz-adv-x="1150" 
+d="M563 751h198l-131 -146h-198zM54 412v144h1060v-144h-1060zM1114 0h-1060v144h1060v-144zM1115 203h-1061v149h1061v-149z" />
+    <glyph glyph-name="FL00CAh" unicode="&#xca;" horiz-adv-x="1150" 
+d="M698 751l131 -146h-197l-38 42l-39 -42h-197l131 146h209zM54 412v144h1060v-144h-1060zM1114 0h-1060v144h1060v-144zM1115 203h-1061v149h1061v-149z" />
+    <glyph glyph-name="FL00EBh" unicode="&#xcb;" horiz-adv-x="1150" 
+d="M666 751h190v-144h-190v144zM331 751h189v-144h-189v144zM54 412v144h1060v-144h-1060zM1114 0h-1060v144h1060v-144zM1115 203h-1061v149h1061v-149z" />
+    <glyph glyph-name="FL00CCh" unicode="&#xcc;" horiz-adv-x="263" 
+d="M49 557v-557h180v557h-180zM171 749h-186l124 -146h186z" />
+    <glyph glyph-name="FL00CDh" unicode="&#xcd;" horiz-adv-x="264" 
+d="M109 749h186l-124 -146h-186zM231 557v-557h-180v557h180z" />
+    <glyph glyph-name="FL00CEh" unicode="&#xce;" horiz-adv-x="272" 
+d="M245 750l127 -146h-191l-37 42l-37 -42h-191l127 146h202zM238 557v-557h-186v557h186z" />
+    <glyph glyph-name="FL00CFh" unicode="&#xcf;" horiz-adv-x="274" 
+d="M219 751h185v-144h-185v144zM-109 751h185v-144h-185v144zM240 557v-557h-187v557h187z" />
+    <glyph glyph-name="FL00D0h" unicode="&#xd0;" horiz-adv-x="1392" 
+d="M464 200v-57h689l13 8v247l-13 9h-689v-61h255v-146h-255zM273 0v200h-219v148h219v202h1003q15 0 30 -9t26 -22t18 -28.5t7 -28.5v-374q0 -13 -7 -28.5t-18 -28.5t-26 -22t-30 -9h-1003z" />
+    <glyph glyph-name="FL00D1h" unicode="&#xd1;" horiz-adv-x="1279" 
+d="M653 602l-39 42l-38 -41h-198l132 146h210l38 -44l38 43h198l-131 -146h-210zM54 556h201l804 -408v408h185v-556h-240l-765 388v-388h-185v556z" />
+    <glyph glyph-name="FL00D2h" unicode="&#xd2;" 
+d="M134 0h920q15 0 29.5 9t25.5 22t18 28.5t7 29.5v378q0 13 -7 29t-18 29t-25.5 22t-29.5 9h-920q-15 0 -29.5 -9t-25.5 -22t-18 -29t-7 -29v-378q0 -14 7 -29.5t18 -28.5t25.5 -22t29.5 -9zM245 402l11 10h674l13 -10v-249l-13 -9h-674l-11 9v249zM601 750h-198l131 -146
+h198z" />
+    <glyph glyph-name="FL00D3h" unicode="&#xd3;" 
+d="M587 750h198l-132 -146h-197zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9
+h-920z" />
+    <glyph glyph-name="FL00D4h" unicode="&#xd4;" 
+d="M696 751l131 -146h-198l-38 42l-38 -42h-198l131 146h210zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378q0 -14 -7 -29.5
+t-18 -28.5t-25.5 -22t-29.5 -9h-920z" />
+    <glyph glyph-name="FL00D5h" unicode="&#xd5;" 
+d="M573 603l-39 42l-37 -41h-198l131 146h211l37 -44l38 43h198l-131 -146h-210zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378
+q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920z" />
+    <glyph glyph-name="FL00D6h" unicode="&#xd6;" 
+d="M337 750h189v-144h-189v144zM672 750h190v-144h-190v144zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378q0 -14 -7 -29.5
+t-18 -28.5t-25.5 -22t-29.5 -9h-920z" />
+    <glyph glyph-name="FL00D7h" unicode="&#xd7;" horiz-adv-x="1116" 
+d="M-1 499l431 -249l-431 -250h271l298 171l297 -171h271l-433 250l433 249h-274l-294 -171l-295 171h-274z" />
+    <glyph glyph-name="FL00D8h" unicode="&#xd8;" 
+d="M245 151l11 -8h13l430 264h-443l-11 -9v-247zM474 143h456l13 8v247l-13 9h-12zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v374q0 13 7 28.5t18 28.5t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-374q0 -13 -7 -28.5t-18 -28.5t-25.5 -22
+t-29.5 -9h-920z" />
+    <glyph glyph-name="FL00D9h" unicode="&#xd9;" horiz-adv-x="1170" 
+d="M244 557h-191v-468q0 -14 7 -29.5t18 -28.5t25.5 -22t29.5 -9h920q15 0 30 9t26 22t18 28.5t7 29.5v468h-192v-404l-13 -9h-674l-11 9v404zM628 749h-198l132 -146h197z" />
+    <glyph glyph-name="FL00DAh" unicode="&#xda;" horiz-adv-x="1170" 
+d="M560 749h197l-131 -146h-198zM246 153l11 -9h674l13 9v404h191v-468q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920q-15 0 -30 9t-26 22t-18 28.5t-7 29.5v468h192v-404z" />
+    <glyph glyph-name="FL00DBh" unicode="&#xdb;" horiz-adv-x="1170" 
+d="M703 751l131 -146h-197l-38 42l-38 -42h-198l131 146h209zM246 153l11 -9h674l13 9v404h191v-468q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920q-15 0 -30 9t-26 22t-18 28.5t-7 29.5v468h192v-404z" />
+    <glyph glyph-name="FL00DCh" unicode="&#xdc;" horiz-adv-x="1170" 
+d="M672 750h190v-144h-190v144zM337 750h189v-144h-189v144zM246 153l11 -9h674l13 9v404h191v-468q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920q-15 0 -30 9t-26 22t-18 28.5t-7 29.5v468h192v-404z" />
+    <glyph glyph-name="FL00DDh" unicode="&#xdd;" horiz-adv-x="1382" 
+d="M663 752h199l-132 -146h-199zM602 242l-572 296l5 19h297l368 -191l369 191h297l4 -19l-575 -298v-240h-193v242z" />
+    <glyph glyph-name="FL00DEh" unicode="&#xde;" 
+d="M251 97l-8 -4l-3 -93h-186v157q0 12 6.5 27t17 28.5t24 22.5t27.5 9h816v53l-12 9h-877v245h186v-104h812q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-168q0 -12 -7 -28t-18.5 -30.5t-25.5 -24.5t-28 -10h-804z" />
+    <glyph glyph-name="FL00DFh" unicode="&#xdf;" 
+d="M932 143l13 9v50h-636v151h550v50l-12 8h-604v-578h-189v723h913q15 0 30 -9t26 -22.5t18 -29t7 -28.5v-114h7q14 0 28 -10t25.5 -25t18.5 -31t7 -28v-170q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-745v143h623z" />
+    <glyph glyph-name="FL00E0h" unicode="&#xe0;" horiz-adv-x="1480" 
+d="M646 556l-636 -556h1478q-622 556 -630 556h-212zM750 422l312 -273h-626zM789 751h-199l132 -146h199z" />
+    <glyph glyph-name="FL00E1h" unicode="&#xe1;" horiz-adv-x="1480" 
+d="M710 751h199l-132 -146h-199zM436 149h626l-312 273zM853 556l636 -556h-1478q622 556 630 556h212z" />
+    <glyph glyph-name="FL00E2h" unicode="&#xe2;" horiz-adv-x="1480" 
+d="M855 751l132 -146h-199l-38 42l-39 -42h-199l132 146h211zM436 149h626l-312 273zM853 556l636 -556h-1478q622 556 630 556h212z" />
+    <glyph glyph-name="FL00E3h" unicode="&#xe3;" horiz-adv-x="1480" 
+d="M715 605l-39 42l-38 -41h-198l131 146h212l37 -44l39 43h198l-131 -146h-211zM436 149h626l-312 274zM853 556l636 -556h-1478q622 556 630 556h212z" />
+    <glyph glyph-name="FL00E4h" unicode="&#xe4;" horiz-adv-x="1480" 
+d="M480 751h191v-144h-191v144zM817 751h191v-144h-191v144zM436 149h626l-312 273zM853 556l636 -556h-1478q622 556 630 556h212z" />
+    <glyph glyph-name="FL00E5h" unicode="&#xe5;" horiz-adv-x="1480" 
+d="M647 752h191v-144h-191v144zM436 149h626l-312 274zM853 556l636 -556h-1478q622 556 630 556h212z" />
+    <glyph glyph-name="FL00E6h" unicode="&#xe6;" horiz-adv-x="2259" 
+d="M754 418q-77 -66 -132 -113t-92 -78.5t-59 -50t-34 -28.5h631zM858 550l292 -252v252h1073v-143h-881v-59h882v-148h-881v-57h880v-143h-2212q625 550 634 550h213z" />
+    <glyph glyph-name="FL00E7h" unicode="&#xe7;" 
+d="M806 0v-165h-443v140h249v25h-478q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v377q0 13 7 29t18 29.5t25.5 22.5t29.5 9h1000v-145h-878l-11 -9v-249l11 -9h878v-144h-328z" />
+    <glyph glyph-name="FL00E8h" unicode="&#xe8;" horiz-adv-x="1150" 
+d="M1114 556h-1060v-556h1060v144h-870v59h871v149h-872v60h871v144zM604 751h-197l131 -146h197z" />
+    <glyph glyph-name="FL00E9h" unicode="&#xe9;" horiz-adv-x="1150" 
+d="M563 751h198l-131 -146h-198zM54 556h1060v-144h-871v-60h872v-149h-871v-59h870v-144h-1060v556z" />
+    <glyph glyph-name="FL00EAh" unicode="&#xea;" horiz-adv-x="1150" 
+d="M698 751l131 -146h-197l-38 42l-39 -42h-197l131 146h209zM54 556h1060v-144h-871v-60h872v-149h-871v-59h870v-144h-1060v556z" />
+    <glyph glyph-name="FL00F7h" unicode="&#xeb;" horiz-adv-x="1150" 
+d="M331 751h189v-144h-189v144zM666 751h190v-144h-190v144zM54 556h1060v-144h-871v-60h872v-149h-871v-59h870v-144h-1060v556z" />
+    <glyph glyph-name="FL00ECh" unicode="&#xec;" horiz-adv-x="1079" 
+d="M54 0h990v144h-403v268h403v144h-990v-144h397v-268h-397v-144zM571 751h-197l131 -146h197z" />
+    <glyph glyph-name="FL00EEh" unicode="&#xed;" horiz-adv-x="1079" 
+d="M527 751h197l-130 -146h-198zM1044 0h-990v144h402v268h-402v144h990v-144h-398v-268h398v-144z" />
+    <glyph glyph-name="FL00EDh" unicode="&#xee;" horiz-adv-x="1079" 
+d="M657 751l131 -146h-197l-38 42l-38 -42h-198l131 146h209zM54 0v144h402v268h-402v144h990v-144h-398v-268h398v-144h-990z" />
+    <glyph glyph-name="FL00EFh" unicode="&#xef;" horiz-adv-x="1079" 
+d="M289 749h189v-144h-189v144zM624 749h189v-144h-189v144zM1044 0h-990v144h402v268h-402v144h990v-144h-398v-268h398v-144z" />
+    <glyph glyph-name="FL00F0h" unicode="&#xf0;" 
+d="M1057 0q15 0 28.5 8.5t24.5 21t17.5 27.5t6.5 28v377q0 13 -7 28.5t-18 29t-25.5 22.5t-29.5 9h-1000v-144h876l13 -9v-51h-889v-259q0 -13 7 -28.5t18 -28.5t25.5 -22t29.5 -9h923zM247 200h696v-49l-13 -8h-674l-9 6v51z" />
+    <glyph glyph-name="FL00F1h" unicode="&#xf1;" horiz-adv-x="1279" 
+d="M653 602l-39 42l-38 -41h-198l132 146h210l38 -44l38 43h198l-131 -146h-210zM54 556h201l804 -408v408h185v-556h-240l-765 388v-388h-185v556z" />
+    <glyph glyph-name="FL00F2h" unicode="&#xf2;" 
+d="M134 0h920q15 0 29.5 9t25.5 22t18 28.5t7 29.5v378q0 13 -7 29t-18 29t-25.5 22t-29.5 9h-920q-15 0 -29.5 -9t-25.5 -22t-18 -29t-7 -29v-378q0 -14 7 -29.5t18 -28.5t25.5 -22t29.5 -9zM245 402l11 10h674l13 -10v-249l-13 -9h-674l-11 9v249zM601 750h-198l131 -146
+h198z" />
+    <glyph glyph-name="FL00F3h" unicode="&#xf3;" 
+d="M587 750h198l-132 -146h-197zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9
+h-920z" />
+    <glyph glyph-name="FL00F4h" unicode="&#xf4;" 
+d="M696 751l131 -146h-198l-38 42l-38 -42h-198l131 146h210zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378q0 -14 -7 -29.5
+t-18 -28.5t-25.5 -22t-29.5 -9h-920z" />
+    <glyph glyph-name="FL00F5h" unicode="&#xf5;" 
+d="M573 603l-39 42l-37 -41h-198l131 146h211l37 -44l38 43h198l-131 -146h-210zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378
+q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920z" />
+    <glyph glyph-name="FL00F6h" unicode="&#xf6;" 
+d="M337 750h189v-144h-189v144zM672 750h190v-144h-190v144zM245 153l11 -9h674l13 9v249l-13 10h-674l-11 -10v-249zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 29.5v378q0 13 7 29t18 29t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -29t7 -29v-378q0 -14 -7 -29.5
+t-18 -28.5t-25.5 -22t-29.5 -9h-920z" />
+    <glyph glyph-name="FL0100h" unicode="&#xf7;" horiz-adv-x="1150" 
+d="M478 189h190v-142h-190v142zM478 497h190v-141h-190v141zM1115 198h-1061v147h1061v-147z" />
+    <glyph glyph-name="FL00F8h" unicode="&#xf8;" 
+d="M245 151l11 -8h13l430 264h-443l-11 -9v-247zM474 143h456l13 8v247l-13 9h-12zM134 0q-15 0 -29.5 9t-25.5 22t-18 28.5t-7 28.5v374q0 13 7 28.5t18 28.5t25.5 22t29.5 9h920q15 0 29.5 -9t25.5 -22t18 -28.5t7 -28.5v-374q0 -13 -7 -28.5t-18 -28.5t-25.5 -22
+t-29.5 -9h-920z" />
+    <glyph glyph-name="FL00F9h" unicode="&#xf9;" horiz-adv-x="1170" 
+d="M244 557h-191v-468q0 -14 7 -29.5t18 -28.5t25.5 -22t29.5 -9h920q15 0 30 9t26 22t18 28.5t7 29.5v468h-192v-404l-13 -9h-674l-11 9v404zM628 749h-198l132 -146h197z" />
+    <glyph glyph-name="FL00FAh" unicode="&#xfa;" horiz-adv-x="1170" 
+d="M560 749h197l-131 -146h-198zM246 153l11 -9h674l13 9v404h191v-468q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920q-15 0 -30 9t-26 22t-18 28.5t-7 29.5v468h192v-404z" />
+    <glyph glyph-name="FL00FBh" unicode="&#xfb;" horiz-adv-x="1170" 
+d="M703 751l131 -146h-197l-38 42l-38 -42h-198l131 146h209zM246 153l11 -9h674l13 9v404h191v-468q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920q-15 0 -30 9t-26 22t-18 28.5t-7 29.5v468h192v-404z" />
+    <glyph glyph-name="FL00FCh" unicode="&#xfc;" horiz-adv-x="1170" 
+d="M672 750h190v-144h-190v144zM337 750h189v-144h-189v144zM246 153l11 -9h674l13 9v404h191v-468q0 -14 -7 -29.5t-18 -28.5t-25.5 -22t-29.5 -9h-920q-15 0 -30 9t-26 22t-18 28.5t-7 29.5v468h192v-404z" />
+    <glyph glyph-name="FL00FDh" unicode="&#xfd;" horiz-adv-x="1382" 
+d="M663 752h199l-132 -146h-199zM602 242l-572 296l5 19h297l368 -191l369 191h297l4 -19l-575 -298v-240h-193v242z" />
+    <glyph glyph-name="FL00FEh" unicode="&#xfe;" horiz-adv-x="1171" 
+d="M245 248h702v51l-13 10h-689v-61zM246 101v-101h-192v551h191v-101h811q15 0 29.5 -8.5t25.5 -22t18 -29t7 -28.5v-168q0 -12 -7 -28t-18.5 -30.5t-25.5 -24.5t-28 -10h-811z" />
+    <glyph glyph-name="FL00FFh" unicode="&#xff;" horiz-adv-x="1382" 
+d="M435 751h191v-144h-191v144zM772 751h191v-144h-191v144zM602 242l-572 296l5 19h297l368 -191l369 191h297l4 -19l-575 -298v-240h-193v242z" />
+  </font>
+</defs></svg>

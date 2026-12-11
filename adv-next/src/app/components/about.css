@@ -1,0 +1,55 @@
+.scroll-reveal {
+  animation: reveal-in linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 60%;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-graphx {
+  color: #f8fafc;
+  font-size: clamp(7rem, 14vw, 13rem);
+  line-height: 0.78;
+  text-shadow:
+    0 0 10px rgb(22 139 255 / 55%),
+    0 0 22px rgb(255 46 170 / 40%);
+}
+
+.about-graphx span {
+  display: inline-block;
+  clip-path: inset(0 100% 0 0);
+  animation: about-graphx-type 4.8s steps(2, end) infinite;
+}
+
+@keyframes about-graphx-type {
+  0%,
+  8%,
+  96%,
+  100% {
+    clip-path: inset(0 100% 0 0);
+  }
+  42%,
+  62% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    animation: none;
+  }
+
+  .about-graphx span {
+    clip-path: none;
+    animation: none;
+  }
+}

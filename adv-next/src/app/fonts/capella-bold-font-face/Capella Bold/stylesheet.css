@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Capella Bold';
+    src: url('capellabold.eot');
+    src: url('capellabold.eot?#iefix') format('embedded-opentype'),
+         url('capellabold.woff') format('woff'),
+         url('capellabold.ttf') format('truetype'),
+         url('capellabold.svg#Capella Bold') format('svg');
+    font-weight: 900;
+    font-style: normal;
+}

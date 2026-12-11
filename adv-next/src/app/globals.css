@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -25,7 +35,7 @@ body {
   width: 100%;
   z-index: 100;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
   padding: 1.25rem 8%;
   background: rgba(0, 0, 0, 0.45);
@@ -36,8 +46,27 @@ body {
 .nav-links {
   list-style: none;
   display: flex;
+  justify-content: flex-end;
   align-items: center;
-  gap: 2.5rem;
+  gap: clamp(1rem, 3vw, 2.5rem);
+}
+
+.nav-links a {
+  font-size: clamp(1.125rem, calc(0.85rem + 1vw), 1.25rem);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+  transition:
+    color 180ms ease,
+    text-decoration-color 180ms ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: #c4b5fd;
+  text-decoration-color: currentColor;
 }
 
 .content p {
@@ -72,5 +101,3 @@ body {
     height: 600px;
     object-fit: cover;
 }
-
-
