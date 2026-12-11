@@ -43,6 +43,16 @@
   }
 }
 
+@media (min-width: 768px) {
+  .about-offset-medium {
+    margin-left: clamp(2rem, 52vw, 62.5rem);
+  }
+
+  .about-offset-large {
+    margin-left: clamp(2rem, 64vw, 100rem);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .scroll-reveal {
     animation: none;

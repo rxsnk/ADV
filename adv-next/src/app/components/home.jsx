@@ -65,26 +65,26 @@ function Home() {
         />
       </div>
 
-      <div className="absolute top-[55%] right-[2%] -translate-y-1/2 z-2 max-w-480px text-white text-left">
+      <div className="relative z-2 mx-auto mt-8 w-full px-5 text-center text-white lg:absolute lg:top-[55%] lg:right-[2%] lg:mt-0 lg:w-auto lg:max-w-[30rem] lg:-translate-y-1/2 lg:px-0 lg:text-left">
         <h1
-          className="home-title-lit text-[125px] leading-[0.5]"
+          className="home-title-lit text-[clamp(3rem,12vw,5rem)] leading-none lg:text-[125px] lg:leading-[0.5]"
           style={{ fontFamily: capellaBold.style.fontFamily }}
         >
           GRAPHX
         </h1>
         <br />
         <h1
-          className="home-title-lit text-[60px] leading-[0.1] text-center tracking-[10px]"
+          className="home-title-lit text-[clamp(1.75rem,6vw,3rem)] leading-tight text-center tracking-[0.16em] lg:text-[60px] lg:leading-[0.1] lg:tracking-[10px]"
           style={{ fontFamily: capellaBold.style.fontFamily }}
         >
           PORTFOLIO
         </h1>
 
 
-        <div className="flex justify-center mt-12 gap-15">
+        <div className="flex flex-wrap justify-center mt-8 gap-3 md:gap-5 lg:mt-12 lg:gap-15">
           <a
             href="#projects"
-            className="text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-8 rounded tracking-[4px]"
+            className="min-h-11 touch-manipulation text-base md:text-lg lg:text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-4 md:px-6 lg:px-8 rounded tracking-[0.12em] lg:tracking-[4px]"
             style={{ fontFamily: YapariTrial.style.fontFamily }}
           >
             MY DESIGN
@@ -92,7 +92,7 @@ function Home() {
 
           <a
             href="#about"
-            className="text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-8 rounded ml-20 tracking-[4px]"
+            className="min-h-11 touch-manipulation text-base md:text-lg lg:text-[20px] bg-violet-500 hover:bg-purple-700 text-white font-bold py-2 px-4 md:px-6 lg:px-8 rounded lg:ml-20 tracking-[0.12em] lg:tracking-[4px]"
             style={{ fontFamily: YapariTrial.style.fontFamily }}
           >
             ABOUT ME

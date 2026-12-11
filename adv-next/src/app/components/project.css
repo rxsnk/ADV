@@ -10,13 +10,31 @@
     border-color 700ms ease;
 }
 
-.project-image-card:hover,
 .project-image-card:focus-within {
   z-index: 2;
-  transform: translateY(-0.5rem) scale(1.07);
-  box-shadow:
-    0 24px 60px rgba(0, 0, 0, 0.5),
-    0 0 32px rgba(194, 242, 58, 0.18);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-image-card:hover {
+    z-index: 2;
+    transform: translateY(-0.5rem) scale(1.07);
+    box-shadow:
+      0 24px 60px rgba(0, 0, 0, 0.5),
+      0 0 32px rgba(194, 242, 58, 0.18);
+  }
+
+  .project-flip-card__front:hover::after {
+    opacity: 1;
+  }
+
+  .project-image-card:hover .project-image-card__image {
+    transform: scale(1.08);
+    filter: saturate(1.35) hue-rotate(12deg) brightness(1.06);
+  }
+}
+
+.project-flip-card__front:focus-visible::after {
+  opacity: 1;
 }
 
 .project-flip-card__inner {
@@ -62,11 +80,6 @@
   pointer-events: none;
   mix-blend-mode: color;
   transition: opacity 450ms ease;
-}
-
-.project-flip-card__front:hover::after,
-.project-flip-card__front:focus-visible::after {
-  opacity: 1;
 }
 
 .project-flip-card__front:active {
@@ -119,11 +132,13 @@
 
 .project-flip-card__action {
   width: 100%;
+  min-height: 2.75rem;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 0.5rem;
   padding: 0.55rem 0.7rem;
   color: #e4e4e7;
   font-size: 0.8rem;
+  touch-action: manipulation;
   transition:
     border-color 200ms ease,
     background-color 200ms ease,
@@ -159,14 +174,14 @@
     filter 900ms ease;
 }
 
-.project-image-card:hover .project-image-card__image,
-.project-image-card:focus-within .project-image-card__image {
-  transform: scale(1.08);
-  filter: saturate(1.35) hue-rotate(12deg) brightness(1.06);
-}
-
 .project-image-card__caption {
   transition: opacity 700ms ease;
+}
+
+@media (hover: none) {
+  .project-image-card__caption {
+    opacity: 1 !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
