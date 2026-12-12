@@ -37,8 +37,8 @@
   }
 
   .home .home-hero-heading--primary {
-    font-size: clamp(4rem, 7.5vw, 7.5rem);
-    line-height: 0.85;
+    font-size: clamp(4rem, 6vw, 6rem);
+    line-height: 0.95;
     white-space: nowrap;
   }
 
