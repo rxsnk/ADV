@@ -72,7 +72,6 @@ function Home() {
         >
           GRAPHX
         </h1>
-        <br />
         <h1
           className="home-title-lit home-hero-heading--secondary text-[clamp(1.75rem,6vw,3rem)] leading-tight text-center tracking-[0.16em]"
           style={{ fontFamily: capellaBold.style.fontFamily }}
