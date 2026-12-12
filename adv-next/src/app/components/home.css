@@ -23,6 +23,43 @@
     0 0 18px rgb(255 255 255 / 20%);
 }
 
+@media (min-width: 1280px) {
+  .home .home-hero-content {
+    position: absolute;
+    top: 55%;
+    right: 2%;
+    width: 52vw;
+    max-width: 44rem;
+    margin-top: 0;
+    padding-inline: 0;
+    transform: translateY(-50%);
+    text-align: left;
+  }
+
+  .home .home-hero-heading--primary {
+    font-size: clamp(4rem, 7.5vw, 7.5rem);
+    line-height: 0.85;
+    white-space: nowrap;
+  }
+
+  .home .home-hero-heading--secondary {
+    font-size: clamp(2.25rem, 3.8vw, 3.25rem);
+    line-height: 1;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+  }
+
+  .home .home-hero-actions {
+    flex-wrap: nowrap;
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+
+  .home .home-hero-action {
+    white-space: nowrap;
+  }
+}
+
 .home-image-interactive__glitch-layer {
   position: absolute;
   inset: 0;
