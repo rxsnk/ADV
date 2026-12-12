@@ -15,7 +15,7 @@ const GlacialIndefference = localFont({
 
 const posterDesigns = [
   {
-    src: "/images/design1.png",
+    src: "/images/Design1.png",
     alt: "AI integration infographic poster",
     title: "AI Integration",
     category: "Infographic poster",
